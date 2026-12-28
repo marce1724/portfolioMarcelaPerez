@@ -1,0 +1,363 @@
+<!DOCTYPE HTML>
+<!--
+	Solid State by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html>
+	<head>
+		<title>Marcela Pérez | Portfolio</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="assets/css/main.css?v=11" />
+		<link rel="stylesheet" href="assets/css/badges.css?v=11" />
+		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+	</head>
+	<body class="is-preload">
+
+		<!-- Page Wrapper -->
+			<div id="page-wrapper">
+
+				<!-- Header -->
+					<header id="header" class="alt">
+						<h1><a href="index.html">Marcela Pérez</a></h1>
+						<nav>
+							<a href="#menu">Menu</a>
+						</nav>
+					</header>
+
+				<!-- Menu -->
+					<nav id="menu">
+						<div class="inner">
+							<h2>Menu</h2>
+							<ul class="links">
+								<li><a href="#about">About Me</a></li>
+								<li><a href="#projects">Projects</a></li>
+								<li><a href="#education">Education</a></li>
+								<li><a href="#experience">Work Experience</a></li>
+								<li><a href="#contact">Contact</a></li>
+							</ul>
+							<a href="#" class="close">Close</a>
+						</div>
+					</nav>
+
+				<!-- Banner -->
+					<section id="banner">
+						<div class="inner">
+							<div class="logo"><span class="icon solid fa-code"></span></div>
+							<h2>Marcela Isabel Pérez</h2>
+							<p>Frontend Engineer | Software Engineer</p>
+						</div>
+					</section>
+
+				<!-- Wrapper -->
+					<section id="wrapper">
+
+						<!-- About Me -->
+							<section id="about" class="wrapper spotlight style1">
+								<div class="inner">
+									<a href="#" class="image"><img src="images/photoMarce.jpg" alt="Portrait of Marcela Pérez" /></a>
+									<div class="content">
+										<h2 class="major">About Me</h2>
+										<p>Frontend Engineer with 9+ years of experience building scalable, high-quality web applications for enterprise environments.</p>
+										<p>Specialized in React, TypeScript, and Next.js, with a strong focus on clean architecture, reusable components, and frontend performance. Experienced in leading the development of large-scale platforms and design systems, collaborating with cross-functional teams to deliver reliable, user-centered products aligned with business goals.</p>
+										<p>Strong ownership of frontend architecture and technical decisions, with a passion for creating intuitive digital experiences that drive real impact.</p>
+									</div>
+								</div>
+							</section>
+
+						<!-- Projects -->
+							<section id="projects" class="wrapper alt style1">
+								<div class="inner">
+									<h2 class="major">Projects</h2>
+									<p>Enterprise projects built for real clients across fintech, healthcare, and e-commerce. Each one shaped by real challenges, tight deadlines, and close collaboration with product and design teams. And always room for the next one.</p>
+									<section class="features">
+										<article>
+											<div class="project-carousel" id="carousel-coopeuch">
+												<div class="slides" id="slides-coopeuch">
+													<img src="images/coopeuch-1.png" alt="Coopeuch Design System screenshot 1" />
+													<img src="images/coopeuch-2.png" alt="Coopeuch Design System screenshot 2" />
+													<img src="images/coopeuch-3.png" alt="Coopeuch Design System screenshot 3" />
+												</div>
+												<button class="carousel-btn prev" onclick="moveSlide('coopeuch', -1)" aria-label="Previous image">&#8249;</button>
+												<button class="carousel-btn next" onclick="moveSlide('coopeuch', 1)" aria-label="Next image">&#8250;</button>
+												<div class="carousel-dots" id="dots-coopeuch">
+													<span class="active" onclick="goToSlide('coopeuch', 0)"></span>
+													<span onclick="goToSlide('coopeuch', 1)"></span>
+													<span onclick="goToSlide('coopeuch', 2)"></span>
+												</div>
+											</div>
+											<h3 class="major">Coopeuch Design System</h3>
+											<p>Led the development of a scalable, multi-platform Design System for React Web, React Native, and Web Components, using Atomic Design and reusable components with centralized business logic. Established a modern development workflow with Turborepo, Figma Design Tokens, Storybook, MCP, automated testing, and CI/CD pipelines to improve consistency and team efficiency.</p>
+											<div class="tech-badges">
+												<span class="badge">Responsive Design</span>
+												<span class="badge">TypeScript</span>
+												<span class="badge">Accessibility (WCAG)</span>
+												<span class="badge">React</span>
+												<span class="badge">Jest</span>
+												<span class="badge">React Native</span>
+												<span class="badge">MCP</span>
+												<span class="badge">Storybook</span>
+												<span class="badge">Figma</span>
+												<span class="badge">Design Systems</span>
+												<span class="badge">Design Tokens</span>
+												<span class="badge">Monorepo</span>
+												<span class="badge">Turborepo</span>
+											</div>
+											<a href="https://d147uqisdh5ted.cloudfront.net/?path=/docs/atoms-avatar--docs" target="_blank" rel="noopener" class="special">Live Demo</a>
+										</article>
+										<article>
+											<div class="project-carousel" id="carousel-redsalud">
+												<div class="slides" id="slides-redsalud">
+													<img src="images/redsalud-1.png" alt="RedSalud screenshot 1" />
+													<img src="images/redsalud-2.png" alt="RedSalud screenshot 2" />
+													<img src="images/redsalud-3.png" alt="RedSalud screenshot 3" />
+												</div>
+												<button class="carousel-btn prev" onclick="moveSlide('redsalud', -1)" aria-label="Previous image">&#8249;</button>
+												<button class="carousel-btn next" onclick="moveSlide('redsalud', 1)" aria-label="Next image">&#8250;</button>
+												<div class="carousel-dots" id="dots-redsalud">
+													<span class="active" onclick="goToSlide('redsalud', 0)"></span>
+													<span onclick="goToSlide('redsalud', 1)"></span>
+													<span onclick="goToSlide('redsalud', 2)"></span>
+												</div>
+											</div>
+											<h3 class="major">RedSalud Healthcare Platform</h3>
+											<p>Developed and maintained React applications for patient registration and medical appointments. Implemented complex forms, validations, API integrations, and user flows for specialist search, appointment booking, confirmation, cancellation, and rescheduling. Also developed a similar platform for Sanatorio Alemán, adapting features and workflows to its needs while maintaining a consistent and scalable user experience.</p>
+											<div class="tech-badges">
+												<span class="badge">React</span>
+												<span class="badge">TypeScript</span>
+												<span class="badge">Styled Components</span>
+												<span class="badge">Figma</span>
+												<span class="badge">Responsive Web App</span>
+												<span class="badge">REST API Integration</span>
+												<span class="badge">Jest</span>
+												<span class="badge">Sonar</span>
+											</div>
+											<a href="https://www.redsalud.cl/" target="_blank" rel="noopener" class="special">Live Demo</a>
+										</article>
+										<article>
+											<div class="project-carousel" id="carousel-araucana">
+												<div class="slides" id="slides-araucana">
+													<img src="images/araucana-1.png" alt="La Araucana screenshot 1" />
+													<img src="images/araucana-2.png" alt="La Araucana screenshot 2" />
+													<img src="images/araucana-3.png" alt="La Araucana screenshot 3" />
+												</div>
+												<button class="carousel-btn prev" onclick="moveSlide('araucana', -1)" aria-label="Previous image">&#8249;</button>
+												<button class="carousel-btn next" onclick="moveSlide('araucana', 1)" aria-label="Next image">&#8250;</button>
+												<div class="carousel-dots" id="dots-araucana">
+													<span class="active" onclick="goToSlide('araucana', 0)"></span>
+													<span onclick="goToSlide('araucana', 1)"></span>
+													<span onclick="goToSlide('araucana', 2)"></span>
+												</div>
+											</div>
+											<h3 class="major">La Araucana Enterprise Platform</h3>
+											<p>Developed a high-performance, responsive, and accessible digital platform using Next.js, Headless CMS, and Server-Side Rendering (SSR), improving user experience, code maintainability, and cross-browser consistency while supporting high traffic and ensuring a seamless, consistent experience across different devices and screen sizes.</p>
+											<div class="tech-badges">
+												<span class="badge">React</span>
+												<span class="badge">Next.js</span>
+												<span class="badge">TypeScript</span>
+												<span class="badge">Figma</span>
+												<span class="badge">Responsive Web</span>
+												<span class="badge">Headless CMS</span>
+												<span class="badge">SSR</span>
+												<span class="badge">MCP</span>
+												<span class="badge">Accessibility (WCAG)</span>
+												<span class="badge">Sonar</span>
+												<span class="badge">Styled Components</span>
+												<span class="badge">API Integration</span>
+											</div>
+											<a href="https://www.laaraucana.cl/trabajadores" target="_blank" rel="noopener" class="special">Live Demo</a>
+										</article>
+										<article>
+											<div class="project-carousel" id="carousel-bodas">
+												<div class="slides" id="slides-bodas">
+													<img src="images/bodas-1.png" alt="Bodas Max screenshot 1" />
+													<img src="images/bodas-2.png" alt="Bodas Max screenshot 2" />
+													<img src="images/bodas-3.png" alt="Bodas Max screenshot 3" />
+												</div>
+												<button class="carousel-btn prev" onclick="moveSlide('bodas', -1)" aria-label="Previous image">&#8249;</button>
+												<button class="carousel-btn next" onclick="moveSlide('bodas', 1)" aria-label="Next image">&#8250;</button>
+												<div class="carousel-dots" id="dots-bodas">
+													<span class="active" onclick="goToSlide('bodas', 0)"></span>
+													<span onclick="goToSlide('bodas', 1)"></span>
+													<span onclick="goToSlide('bodas', 2)"></span>
+												</div>
+											</div>
+											<h3 class="major">Bodas Max E-Commerce Platform</h3>
+											<p>Designed and developed responsive landing pages, interactive wedding gift registries, and product catalog interfaces. Built seamless shopping cart and checkout experiences, ensuring consistent UI components and an optimized user experience across devices, with a strong focus on intuitive navigation, visual consistency, and smooth interactions throughout the shopping journey.</p>
+											<div class="tech-badges">
+												<span class="badge">React</span>
+												<span class="badge">Next.js</span>
+												<span class="badge">TypeScript</span>
+												<span class="badge">Figma</span>
+												<span class="badge">Responsive Web</span>
+												<span class="badge">E-Commerce UI</span>
+												<span class="badge">Cart & Checkout Flow</span>
+												<span class="badge">Apollo</span>
+												<span class="badge">NestJS</span>
+												<span class="badge">TypeORM</span>
+												<span class="badge">Docker</span>
+												<span class="badge">Jest</span>
+												<span class="badge">Sonar</span>
+											</div>
+											<a href="https://www.max.com.gt/bodas-max" target="_blank" rel="noopener" class="special">Live Demo</a>
+										</article>
+									</section>
+								</div>
+							</section>
+
+						<!-- Education & Languages -->
+							<section id="education" class="wrapper spotlight style3">
+								<div class="inner">
+									<div class="content">
+										<h2 class="major">Education</h2>
+										<div class="resume-entry">
+											<h3 style="margin-bottom:0.1em;">Bachelor of Science in Computer Engineering</h3>
+											<p style="margin:0;">Catholic University of Honduras</p>
+										<p style="margin:0 0 1.5em 0;">Jan 2011 – Nov 2015</p>
+										</div>
+
+										<h2 class="major">Languages</h2>
+										<p style="margin:0;">
+											<strong>Spanish</strong> — Native<br />
+											<strong>English</strong> — Fluent<br />
+											<strong>German</strong> — Basic
+										</p>
+									</div>
+								</div>
+							</section>
+
+						<!-- Work Experience -->
+							<section id="experience" class="wrapper alt style1">
+								<div class="inner">
+									<div class="content">
+										<h2 class="major">Work Experience</h2>
+
+										<!-- Soho Humantech -->
+										<div class="resume-entry">
+											<h3 style="margin-bottom:0.1em;">Frontend Engineer — Soho Humantech</h3>
+											<p style="margin:0 0 0.1em 0;"><strong>Mar 2024 – Present &nbsp;·&nbsp; Chile, Remote</strong></p>
+											<ul style="margin-bottom:0;">
+												<li><strong>Coopeuch Design System:</strong> Led the development of a multi-platform design system across React Web, React Native, and Web Components, unifying UI/UX and improving development efficiency. Built reusable components with centralized business logic using the Adapter Pattern. Established modern infrastructure with Turborepo, Figma Design Tokens, MCP, automated testing, and CI/CD pipelines.</li>
+												<li><strong>RedSalud Healthcare Platform:</strong> Developed and maintained React-based frontend applications for patient registration and medical appointment management. Implemented complex forms, validations, and API integrations, as well as user flows for specialist search, medical center management, location selection, and end-to-end appointment lifecycle management.</li>
+												<li><strong>Sodexo Bonus Management:</strong> Developed a dashboard with real-time analytics and automated workflows that optimized corporate bonus management, enabling faster approvals and improving HR efficiency.</li>
+												<li><strong>Gasco Production Management:</strong> Architected scalable React-based frontend applications using Redux Toolkit and integrating Looker SDK and GCP services, including BigQuery, to provide real-time production analytics, inventory visibility, and end-to-end cylinder traceability.</li>
+												<li><strong>La Araucana Enterprise Platform:</strong> Built a headless CMS-driven platform with Next.js and SSR, delivering a responsive, accessible UI that supported high user traffic and improved code maintainability.</li>
+												<li><strong>Gasco Audio Analytics:</strong> Implemented a full-stack application with real-time data visualization, advanced search, and Excel export features, integrated with a Node.js backend.</li>
+												<li><strong>Bodas Max E-Commerce Platform:</strong> Designed and developed responsive landing pages, interactive wedding gift registries, and product catalog interfaces. Built seamless shopping cart and checkout experiences with a strong focus on intuitive navigation and visual consistency.</li>
+											</ul>
+											<p style="margin:0.1em 0 0 0;"><strong>Core Technologies:</strong> React, Next.js, TypeScript, JavaScript (ES6+), Node.js, React Native, Web Components, Tailwind CSS, HTML5, CSS3, Redux Toolkit, Context API, Zustand, Vite, Design Systems, Monorepo, Turborepo, Figma Design Tokens, Storybook, Jest, React Testing Library, Accessibility (WCAG), CI/CD, REST APIs, Looker SDK, GCP, BigQuery, SonarQube, MCP.</p>
+											<p style="margin-top:0.2em !important;"><strong>Agentic Development & AI Workflows:</strong> Integrated AI-powered development workflows using Amazon Q Developer and Kiro, leveraging spec-driven development and Figma MCP integrations to streamline implementation and maintain design consistency.</p>
+										</div>
+
+										<!-- Ficohsa Bank -->
+										<div class="resume-entry">
+											<h3 style="margin-bottom:0.1em;">Senior Software Engineer — Ficohsa Bank</h3>
+											<p style="margin:0 0 0.1em 0;"><strong>Aug 2020 – Mar 2024 &nbsp;·&nbsp; Honduras, Hybrid</strong></p>
+											<ul style="margin-bottom:0;">
+												<li><strong>Debit Card Management Platform:</strong> Developed a platform that improved service delivery for over 20,000 monthly clients, enhancing transaction tracking and the overall user experience.</li>
+												<li><strong>Secure Web Payment Application:</strong> Built a payment solution using React and JavaScript, integrating RESTful APIs to support over 50,000 users and ensure reliable, secure transactions.</li>
+												<li><strong>System Optimization:</strong> Collaborated with software architects to implement advanced React features and optimize database performance, improving system reliability and scalability.</li>
+											</ul>
+											<p style="margin:0.1em 0 1.5em 0;"><strong>Core Technologies:</strong> React, Next.js, JavaScript, TypeScript, Tailwind CSS, Context API, GraphQL, Apollo Client, RESTful APIs, Axios, Fetch API, Styled Components, Formik, Oracle PL/SQL, SQL Server, MongoDB, Mongoose, JWT, Bcrypt.</p>
+										</div>
+
+										<!-- Banrural Bank -->
+										<div class="resume-entry">
+											<h3 style="margin-bottom:0.1em;">Software Engineer — Banrural Bank</h3>
+											<p style="margin:0 0 0.1em 0;"><strong>Mar 2018 – Aug 2020 &nbsp;·&nbsp; Honduras, On-site</strong></p>
+											<ul style="margin-bottom:0;">
+												<li><strong>Online Payment Applications:</strong> Developed multiple web applications for online payments using ASP.NET MVC, AJAX, JavaScript, and SQL Server, enhancing the user experience and supporting secure transactions for more than 40,000 clients.</li>
+												<li><strong>High-Performance Web Platform:</strong> Built a high-performance platform using SQL Server that improved data management efficiency through advanced indexing, query optimization, and security enhancements, strengthening overall performance and reliability.</li>
+												<li><strong>API Development:</strong> Designed and implemented RESTful APIs for seamless integration with external systems, enabling secure data exchange and efficient communication with third-party services.</li>
+											</ul>
+											<p style="margin:0.1em 0 1.5em 0;"><strong>Core Technologies:</strong> ASP.NET MVC, C#, JavaScript, SQL Server, Entity Framework, jQuery, AJAX, Bootstrap, HTML5, CSS3, MySQL.</p>
+										</div>
+
+										<!-- Tecnología Transaccional -->
+										<div class="resume-entry">
+											<h3 style="margin-bottom:0.1em;">Software Engineer — Tecnología Transaccional</h3>
+											<p style="margin:0 0 0.1em 0;"><strong>Jun 2017 – Dec 2017 &nbsp;·&nbsp; Honduras, On-site</strong></p>
+											<ul style="margin-bottom:0;">
+												<li><strong>Barcode & Product Management:</strong> Developed an ASP.NET MVC web application for barcode printing and product management, delivering tailored solutions based on client requirements.</li>
+												<li><strong>Database Optimization:</strong> Engineered advanced SQL and PL/SQL scripts to improve system efficiency and maintain high performance in demanding environments.</li>
+												<li><strong>Financial Sector Systems:</strong> Managed relational databases in the financial sector, strengthening data security and improving overall system performance and reliability.</li>
+											</ul>
+											<p style="margin:0.1em 0 0 0;"><strong>Core Technologies:</strong> ASP.NET MVC, C#, SQL Server, Entity Framework, JavaScript, Windows Mobile.</p>
+										</div>
+
+									</div>
+								</div>
+							</section>
+
+
+
+					</section>
+
+				<!-- Footer / Contact -->
+					<section id="footer"><a id="contact"></a>
+						<div class="inner">
+							<h2 class="major">Contact</h2>
+							<p>Got an idea or opportunity? Let's build something great together.</p>
+							<ul class="contact">
+								<li class="icon solid fa-map-marker-alt">Tegucigalpa, Honduras · Open to remote worldwide</li>
+								<li class="icon solid fa-envelope"><a href="mailto:contact.marcela.perez@gmail.com">contact.marcela.perez@gmail.com</a></li>
+								<li class="icon brands fa-linkedin-in"><a href="https://www.linkedin.com/in/marcela-perez-375811212/" target="_blank" rel="noopener">linkedin.com/in/marcela-perez-375811212</a></li>
+								<li class="icon brands fa-github"><a href="https://github.com/marce1724" target="_blank" rel="noopener">github.com/marce1724</a></li>
+								<li class="icon solid fa-phone"><a href="tel:+50496756622">+504 9675-6622</a></li>
+							</ul>
+							<ul class="copyright">
+								<li>&copy; Marcela Pérez | Portfolio <span id="copyright-year"></span></li>
+							</ul>
+							<script>document.getElementById('copyright-year').textContent = new Date().getFullYear();</script>
+						</div>
+					</section>
+
+			</div>
+
+		<!-- Scripts -->
+			<script src="assets/js/jquery.min.js"></script>
+			<script src="assets/js/jquery.scrollex.min.js"></script>
+			<script src="assets/js/browser.min.js"></script>
+			<script src="assets/js/breakpoints.min.js"></script>
+			<script src="assets/js/util.js"></script>
+			<script src="assets/js/main.js"></script>
+			<script>
+				var carousels = {};
+
+				function initCarousel(id, total) {
+					carousels[id] = 0;
+				}
+
+				function moveSlide(id, dir) {
+					var slides = document.getElementById('slides-' + id);
+					var dots = document.getElementById('dots-' + id);
+					var total = slides.children.length;
+					carousels[id] = (carousels[id] + dir + total) % total;
+					slides.style.transform = 'translateX(-' + (carousels[id] * 100) + '%)';
+					updateDots(dots, carousels[id]);
+				}
+
+				function goToSlide(id, index) {
+					var slides = document.getElementById('slides-' + id);
+					var dots = document.getElementById('dots-' + id);
+					carousels[id] = index;
+					slides.style.transform = 'translateX(-' + (index * 100) + '%)';
+					updateDots(dots, index);
+				}
+
+				function updateDots(dotsEl, active) {
+					var dots = dotsEl.children;
+					for (var i = 0; i < dots.length; i++) {
+						dots[i].classList.toggle('active', i === active);
+					}
+				}
+
+				initCarousel('coopeuch', 3);
+				initCarousel('araucana', 3);
+				initCarousel('redsalud', 3);
+				initCarousel('bodas', 3);
+			</script>
+
+	</body>
+</html>

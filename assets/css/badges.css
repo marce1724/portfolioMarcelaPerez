@@ -1,0 +1,193 @@
+.tech-badges {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    gap: 8px !important;
+    margin-top: 16px !important;
+    margin-bottom: 24px !important;
+    padding: 0 !important;
+    list-style: none !important;
+}
+
+.tech-badges .badge {
+    display: inline-block !important;
+    padding: 5px 14px !important;
+    border: 2px solid rgba(255, 255, 255, 0.5) !important;
+    border-radius: 20px !important;
+    color: rgba(255, 255, 255, 0.9) !important;
+    font-family: Raleway, Helvetica, sans-serif !important;
+    font-size: 11px !important;
+    font-weight: 700 !important;
+    letter-spacing: 1px !important;
+    text-transform: uppercase !important;
+    background-color: transparent !important;
+    background: transparent !important;
+    line-height: 1.5 !important;
+    white-space: nowrap !important;
+    box-sizing: border-box !important;
+    cursor: default !important;
+    transition: border-color 0.2s, background-color 0.2s !important;
+}
+
+.tech-badges .badge:hover {
+    border-color: rgba(255, 255, 255, 0.9) !important;
+    background-color: rgba(255, 255, 255, 0.08) !important;
+}
+
+/* Project featured: full width card */
+.project-featured {
+    width: 100%;
+    margin-bottom: 3em;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding-bottom: 2.5em;
+}
+
+.project-featured-content {
+    margin-top: 1.5em;
+}
+
+.project-featured-content h3.major {
+    font-size: 1.1em;
+}
+
+/* Project Carousel */
+.project-carousel {
+    position: relative;
+    overflow: hidden;
+    border-radius: 5px 5px 0 0;
+    margin-bottom: 1.75em;
+    margin-left: -1.75em;
+    margin-top: -1.75em;
+    width: calc(100% + 3.5em);
+}
+
+@media screen and (max-width: 736px) {
+    .project-carousel {
+        margin-bottom: 1.5em;
+        margin-left: -1.5em;
+        margin-top: -1.5em;
+        width: calc(100% + 3em);
+    }
+}
+
+.project-carousel .slides {
+    display: flex;
+    transition: transform 0.4s ease;
+}
+
+.project-carousel .slides img {
+    min-width: 100%;
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    display: block;
+    border-radius: 4px;
+}
+
+.project-carousel .carousel-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0, 0, 0, 0.45) !important;
+    border: 2px solid rgba(255, 255, 255, 0.3) !important;
+    border-radius: 50% !important;
+    color: rgba(255, 255, 255, 0.85) !important;
+    width: 36px !important;
+    height: 36px !important;
+    font-size: 14px !important;
+    cursor: pointer !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    padding: 0 !important;
+    line-height: 1 !important;
+    transition: background 0.2s, border-color 0.2s !important;
+    z-index: 2;
+}
+
+.project-carousel .carousel-btn:hover {
+    background: rgba(0, 0, 0, 0.7) !important;
+    border-color: rgba(255, 255, 255, 0.7) !important;
+}
+
+.project-carousel .carousel-btn.prev { left: 10px; }
+.project-carousel .carousel-btn.next { right: 10px; }
+
+.project-carousel .carousel-dots {
+    position: absolute;
+    bottom: 8px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 6px;
+}
+
+.project-carousel .carousel-dots span {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.4);
+    display: inline-block;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.project-carousel .carousel-dots span.active {
+    background: rgba(255, 255, 255, 0.95);
+}
+
+/* Work Experience left-aligned */
+#experience .content {
+    text-align: left !important;
+}
+
+#experience .resume-entry {
+    margin-bottom: 2em;
+}
+
+#experience .resume-entry h3 {
+    font-size: 0.9em !important;
+    margin-bottom: 0 !important;
+}
+
+#experience .resume-entry p {
+    font-size: 0.85em !important;
+    line-height: 1.6 !important;
+    margin: 0 0 0.2em 0 !important;
+}
+
+#experience .resume-entry ul {
+    margin: 0.1em 0 0 1.2em !important;
+    padding: 0 !important;
+    list-style: disc !important;
+}
+
+#experience .content ul {
+    margin-bottom: 0 !important;
+}
+
+#experience .resume-entry ul li {
+    margin-bottom: 0.3em !important;
+    font-size: 0.85em !important;
+    line-height: 1.6 !important;
+}
+
+/* Equal height cards with Live Demo pinned to bottom */
+.features article {
+    display: flex !important;
+    flex-direction: column !important;
+}
+
+.features article h3.major,
+.features article p,
+.features article .tech-badges {
+    flex-shrink: 0;
+}
+
+.features article .tech-badges {
+    flex-grow: 1 !important;
+    align-content: flex-start !important;
+}
+
+.features article a.special {
+    margin-top: auto !important;
+}
